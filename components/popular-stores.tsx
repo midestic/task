@@ -1,9 +1,10 @@
 import { stores } from "@/mockData/popular-stores";
 import { SectionLabel } from "./ui/label";
+import Image from "next/image";
 
-export default function HowItWorks() {
+export default function PopularStories() {
   return (
-    <div className="space-y-[24px]">
+    <div className="space-y-[24px] py-[50px]">
       <div className="flex flex-col gap-[24px] items-center">
         <SectionLabel>Popular Stores</SectionLabel>
 
@@ -20,9 +21,19 @@ export default function HowItWorks() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-[24px]">
-        {stores.map(() => (
-          <div></div>
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-[24px] w-[70%] mx-auto">
+        {stores.map((brand, i) => (
+          <div
+            key={i}
+            className="bg-[#EDEDED] h-[140px] rounded-[32px] py-[40px] px-[24px] flex justify-center items-center"
+          >
+            <Image
+              src={brand.logo}
+              width={brand.width}
+              height={brand.height}
+              alt=""
+            />
+          </div>
         ))}
       </div>
     </div>
