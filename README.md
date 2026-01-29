@@ -1,4 +1,4 @@
-# Frontend Assessment - Single Landing Page
+# SESMEIC Assessment
 
 A pixel-perfect replication of the provided Figma design as a single landing page.
 
