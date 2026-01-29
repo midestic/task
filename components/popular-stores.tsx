@@ -8,7 +8,7 @@ export default function PopularStories() {
       <div className="flex flex-col gap-[24px] items-center">
         <SectionLabel>Popular Stores</SectionLabel>
 
-        <div className="space-y-[12px] max-w-[60%]">
+        <div className="space-y-[12px] w-[60%] max-md:w-[80%]">
           <p className="font-[500] text-[48px] text-[#181818] text-center">
             Top Stores Nigerians Shop From
           </p>
@@ -21,7 +21,7 @@ export default function PopularStories() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-[24px] w-[70%] mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-[24px] w-[70%] max-md:w-[90%] mx-auto">
         {stores.map((brand, i) => (
           <div
             key={i}

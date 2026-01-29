@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function FeaturesGrid() {
   return (
-    <div className="py-[48px] px-[124px]">
+    <div className="py-[48px] px-[124px] max-md:px-[20px]">
       <div className="grid grid-cols-1 sm:grid-cols-4 gap-[24px]">
         {features.map((item, i) => (
           <div

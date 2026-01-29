@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function CreateAccount() {
   return (
-    <div className="py-[48px] px-[124px] grid grid-cols-1 sm:grid-cols-2 gap-[24px]">
+    <div className="py-[48px] px-[124px] max-md:px-[20px] grid grid-cols-1 sm:grid-cols-2 gap-[24px]">
       <div className="flex justify-start items-center">
         <div className="space-y-[32px]">
           <p className="font-[900] text-[52px] text-[#181818] leading-[62.4px]">

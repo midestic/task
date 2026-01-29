@@ -3,7 +3,7 @@ import { SectionLabel } from "./ui/label";
 
 export default function FAQ() {
   return (
-    <div className="py-[48px] px-[124px] space-y-[32px]">
+    <div className="py-[48px] px-[124px] space-y-[32px] max-md:px-[20px]">
       <div className="space-y-[24px]  mx-auto  flex flex-col items-center">
         <SectionLabel>Built for You</SectionLabel>
 
@@ -18,7 +18,7 @@ export default function FAQ() {
         </div>
       </div>
 
-      <div className="w-[60%] mx-auto space-y-[16px]">
+      <div className="w-[60%] mx-auto space-y-[16px] max-md:w-[90%]">
         <Faq
           question="Do I get a personal warehouse address?"
           answer="No. All packages are received at our shared overseas warehouse and processed securely."
@@ -68,7 +68,7 @@ type FaqType = {
 
 const Faq = ({ question, answer }: FaqType) => {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 h-[116px] p-[32px] bg-[#EDEDED] rounded-[32px]">
+    <div className="grid grid-cols-1 sm:grid-cols-2 h-auto p-[32px] bg-[#EDEDED] rounded-[32px]">
       <div className="flex justify-start items-center font-[700] text-[16px] text-[#181818]">
         {question}
       </div>

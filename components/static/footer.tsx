@@ -35,8 +35,9 @@ export default function Footer() {
       href: "#",
     },
   ];
+
   return (
-    <div className="bg-[#003631] pt-[48px]  gap-[48px] w-full flex flex-col items-center">
+    <div className="bg-[#003631] pt-[48px]  gap-[48px] w-full flex flex-col items-center max-md:px-[20px]">
       <div className="space-y-[16px] w-full flex flex-col items-center">
         <div className="mx-auto flex items-center gap-[8px] ">
           <span className="w-[32px] h-[32px] rounded-full bg-white"></span>{" "}
@@ -48,7 +49,7 @@ export default function Footer() {
           and transparently.
         </p>
       </div>
-      <div className="flex items-center gap-[24px]">
+      <div className="flex items-center gap-[24px] flex-wrap">
         {tabs.map((tab, i) => (
           <Button
             key={i}

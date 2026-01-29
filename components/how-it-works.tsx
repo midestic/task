@@ -67,7 +67,7 @@ export default function HowitWorks() {
           </div>
         </div>
 
-        <div className=" flex flex-col justify-around items-center">
+        <div className=" flex flex-col justify-around items-center max-md:hidden">
           <Image
             src={"/icons/top-pole.svg"}
             width={300}
@@ -111,6 +111,7 @@ export default function HowitWorks() {
             width={15}
             height={135}
             alt="connect"
+            className="max-md:hidden"
           />
 
           <div className="h-[334px] space-y-[16px]  flex flex-col justify-between">

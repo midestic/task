@@ -3,7 +3,7 @@ import { SectionLabel } from "./ui/label";
 
 export default function BuiltForYou() {
   return (
-    <div className="py-[48px] px-[124px] space-y-[32px]">
+    <div className="py-[48px] px-[124px] space-y-[32px] max-md:px-[20px]">
       <div className="space-y-[24px]  mx-auto  flex flex-col items-center">
         <SectionLabel>Built for You</SectionLabel>
 
