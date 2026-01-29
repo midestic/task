@@ -19,9 +19,9 @@ export default function PlatformHighlights() {
       </div>
 
       <div className="w-full grid grid-cols-1 sm:grid-cols-3 gap-[24px]">
-        {platform.map((item) => (
+        {platform.map((item, i) => (
           <div
-            key={item.title}
+            key={i}
             className="rounded-[32px] border border-[#D7D7D7] overflow-hidden"
           >
             <div className="h-[324px] relative">

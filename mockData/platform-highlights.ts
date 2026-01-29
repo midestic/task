@@ -31,7 +31,7 @@ export const platform: PlatformTypes = [
 
   {
     img: "/icons/p5.svg",
-    title: "Real-Time Tracking",
+    title: "Assisted Purchase",
     desc: "If a store doesn’t accept your card, share the product link and we’ll help you buy it.",
   },
 
