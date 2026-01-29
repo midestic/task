@@ -20,7 +20,7 @@ A pixel-perfect replication of the provided Figma design.
 
 ```bash
 # Clone the repository
-git clone <repo-url>
+git clone https://github.com/midestic/task.git
 
 # Navigate to the project
 cd sesmeic
