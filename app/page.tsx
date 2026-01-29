@@ -1,4 +1,5 @@
 import BuiltForYou from "@/components/built-for-you";
+import FAQ from "@/components/faq";
 import FeaturesGrid from "@/components/features-grid";
 import HeroSection from "@/components/hero-section";
 import HowitWorks from "@/components/how-it-works";
@@ -14,6 +15,7 @@ export default function Home() {
       <PlatformHighlights />
       <BuiltForYou />
       <FeaturesGrid />
+      <FAQ />
     </div>
   );
 }
