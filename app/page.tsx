@@ -1,5 +1,6 @@
 import HeroSection from "@/components/hero-section";
 import HowitWorks from "@/components/how-it-works";
+import PlatformHighlights from "@/components/platform-highlights";
 import PopularStories from "@/components/popular-stores";
 
 export default function Home() {
@@ -8,6 +9,7 @@ export default function Home() {
       <HeroSection />
       <PopularStories />
       <HowitWorks />
+      <PlatformHighlights />
     </div>
   );
 }
