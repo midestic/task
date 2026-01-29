@@ -1,12 +1,12 @@
 # SESMEIC Assessment
 
-A pixel-perfect replication of the provided Figma design as a single landing page.
+A pixel-perfect replication of the provided Figma design.
 
 ## Tech Stack
 - **Next.js** (App Router)
 - **Tailwind CSS**
 - **shadcn/ui** components
-- Framer Motion (for hero section animation)
+- React bits (for hero section animation)
 
 ## Features
 - Fully responsive design (mobile, tablet, desktop)
@@ -17,10 +17,10 @@ A pixel-perfect replication of the provided Figma design as a single landing pag
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone <repo-url>
 
 # Navigate to the project
-cd <project-folder>
+cd sesmeic
 
 # Install dependencies
 npm install
